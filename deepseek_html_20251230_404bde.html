@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>周曼慈 - 个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .resume-container {
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 40px;
+            position: relative;
+        }
+        
+        .header {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 25px;
+        }
+        
+        .photo {
+            width: 120px;
+            height: 168px;
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+            border: 1px solid #ddd;
+            margin-right: 30px;
+            flex-shrink: 0;
+        }
+        
+        .basic-info {
+            flex: 1;
+        }
+        
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            font-size: 16px;
+            color: #555;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            font-size: 22px;
+            color: #4a90e2;
+            border-left: 5px solid #4a90e2;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .education-item, .experience-item, .work-item, .research-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px dashed #eee;
+        }
+        
+        .education-item:last-child, .experience-item:last-child, .work-item:last-child, .research-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .institution {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .details {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            color: #e74c3c;
+            font-weight: 600;
+        }
+        
+        .course-list, .task-list {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .course-list li, .task-list li {
+            margin-bottom: 5px;
+            color: #555;
+        }
+        
+        .honors {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 10px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .paper-item {
+            padding: 15px;
+            background-color: #f8fafc;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2ecc71;
+        }
+        
+        .paper-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        
+        .paper-info {
+            color: #555;
+            font-size: 15px;
+        }
+        
+        .awards-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        
+        .award-category {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        
+        .award-category h3 {
+            color: #4a90e2;
+            margin-bottom: 15px;
+            font-size: 18px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+        }
+        
+        .award-item {
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px dotted #ddd;
+        }
+        
+        .award-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #777;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .resume-container {
+                padding: 20px;
+            }
+            
+            .header {
+                flex-direction: column;
+            }
+            
+            .photo {
+                margin-right: 0;
+                margin-bottom: 20px;
+                align-self: center;
+            }
+            
+            .awards-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="header">
+            <div class="photo">
+                [证件照]
+            </div>
+            <div class="basic-info">
+                <h1 class="name">周曼慈</h1>
+                <div class="contact-info">
+                    <div>性别：女 | 民族：汉族 | 出生年月：2003.5</div>
+                    <div>政治面貌：中共预备党员 | 籍贯：浙江</div>
+                    <div>电话：13968079092 | 邮箱：zmc1498585872@163.com</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">教育背景</h2>
+            
+            <div class="education-item">
+                <div class="institution">北京中医药大学 管理学院 公共事业管理（卫生事业管理方向) 国家级一流本科专业</div>
+                <div class="details">
+                    <span class="highlight">GPA：3.964/4.00</span> | 
+                    <span class="highlight">综合成绩：93.75</span> | 
+                    <span class="highlight">专业成绩排名：1/60</span> | 
+                    <span class="highlight">英语能力：CET-6 620</span>
+                </div>
+                <div class="details"><strong>核心课程：</strong>线性代数（100）卫生经济学（98）现代医学基础概论（98）卫生统计学与软件应用（97）经济学（97）</div>
+                <div class="honors">
+                    <strong>荣誉表彰：</strong>国家奖学金（0.2%） 北京市三好学生（全校仅20位） 校级特等奖学金（1%）等
+                </div>
+            </div>
+            
+            <div class="education-item">
+                <div class="institution">清华大学 万科公共卫生与健康学院 公共卫生</div>
+                <div class="details"><strong>核心课程：</strong>真实世界的医药卫生决策 全球卫生与健康治理 社会决定因素与健康 人群营养与健康</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">实习实践</h2>
+            
+            <div class="experience-item">
+                <div class="institution">北京医院-教育处 | 2023.11.27-2024.1.12</div>
+                <ul class="task-list">
+                    <li>医学教育课题的搜集与整理；医学教育文献的检索、导出与可视化分析</li>
+                    <li>绘制北京医院教育组织结构图；资料汇编；医疗数据录入与整理</li>
+                    <li>参与组织北医老研所导师遴选会、全科医生培训会、论文答辩等</li>
+                </ul>
+            </div>
+            
+            <div class="experience-item">
+                <div class="institution">北京市房山区卫健委-医政科 | 2024.4.1-2024.7.3</div>
+                <ul class="task-list">
+                    <li>2024年上半年工作总结及下半年工作思路ppt制作；大型医院巡查细则更新</li>
+                    <li>实现一体化村卫生室名单、房山区选派到内蒙的专业技术人才名单等资料整理</li>
+                    <li>房山区2024年庆祝第七个中国医师节活动方案撰写等</li>
+                </ul>
+            </div>
+            
+            <div class="experience-item">
+                <div class="institution">浙江省萧山医院-门诊办 | 2025.2.24-2025.4.18</div>
+                <ul class="task-list">
+                    <li>参加医院组织的医疗纠纷解决培训课程，学习医疗纠纷产生的原因、处理原则和方法</li>
+                    <li>数据录入与文档整理；跟随带教老师熟悉门诊的布局和各科室的位置</li>
+                    <li>了解门诊的工作流程，包括患者挂号、分诊、就诊、检查、取药等环节；参与志愿者管理工作</li>
+                </ul>
+            </div>
+            
+            <div class="experience-item">
+                <div class="institution">《数智赋能，激活基层治理"神经末梢"：乡村振兴视域下"互联网+"县域中医智能医共体的实践与思考------以浙江省嘉兴市海盐县为例》 | 2023.7-2023.8</div>
+                <ul class="task-list">
+                    <li>实证调研浙江省嘉兴市海盐县县域中医智能医共体的运行情况和利益相关者对建设的满意度，总结实施效果与困境</li>
+                    <li>暑期社会实践项目优秀团队（连续2年）和先进个人</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">学生工作</h2>
+            
+            <div class="work-item">
+                <div class="institution">公共事业管理1班班长（连续4年） | 2021.9-2025.9</div>
+                <ul class="task-list">
+                    <li>综合量化分数审核；德育答辩材料整合；疫情期间信息收集；奖学金评议；信息上传下达</li>
+                </ul>
+            </div>
+            
+            <div class="work-item">
+                <div class="institution">管理学院就业创业中心创新创业部部长 | 2022.9-2023.9</div>
+                <div class="institution">管理学院就业创业中心主任 | 2023.9-2024.9</div>
+                <ul class="task-list">
+                    <li>开发青创工程、青职工程；组织举办北京中医药大学第一届职业规划大赛、管院青创杯</li>
+                    <li>组织学院创新创业工作</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">科研成果</h2>
+            
+            <div class="paper-item">
+                <div class="paper-title">《基层医生智慧医疗采纳意愿的影响机理研究》</div>
+                <div class="paper-info">《中国医院管理》（北大核心）发表 | 第一作者</div>
+            </div>
+            
+            <div class="paper-item">
+                <div class="paper-title">《安徽省H市县域医疗卫生共同体对数字健康技术的采纳意愿影响因素研究》</div>
+                <div class="paper-info">《医学与社会》（北大核心）发表 | 第一作者</div>
+            </div>
+            
+            <div class="paper-item">
+                <div class="paper-title">《Progress and challenges in integrated traditional Chinese and western medicine in China from 2002 to 2021》</div>
+                <div class="paper-info">《Frontiers in Pharmacology》（SCI JCR1区）发表 | 第一作者</div>
+            </div>
+            
+            <div class="paper-item">
+                <div class="paper-title">《Evaluation of health resources and service utilization in traditional Chinese medicine hospitals in China based on WHO's comprehensive evaluation model》</div>
+                <div class="paper-info">《Health Policy and Technology》（SCI JCR1区）发表 | 第一作者</div>
+            </div>
+            
+            <div class="paper-item">
+                <div class="paper-title">《Spatio-temporal patterns and determinants of persistent catastrophic health expenditure in China: evidence from the China Family Panel Studies》</div>
+                <div class="paper-info">《Frontiers in Public Health》（SCI JCR1区）发表 | 第一作者</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">科研经历</h2>
+            
+            <div class="research-item">
+                <div class="institution">国家级大学生创新创业训练计划项目 《干燥综合征患者报告结局量表的编制与验证》 | 项目负责人 | 2023.05-2024.02</div>
+                <ul class="task-list">
+                    <li>项目入选<strong>第十六届全国大学生创新创业年会、北京高校大学生创新创业训练计划项目优秀案例</strong></li>
+                </ul>
+            </div>
+            
+            <div class="research-item">
+                <div class="institution">国家级大学生创新创业训练计划项目 《分级诊疗视域下数智赋能基层中医药的服务模式和采纳意愿影响机理研究》 | 项目负责人 | 2024.05-至今</div>
+                <ul class="task-list">
+                    <li>本课题以县域医共体数字治理实践为例，深入剖析平台型、产品型、资源整合型数字医疗服务模式，从医生、患者、医疗机构三类主体视角出发，探讨其对数字医疗的认知现状和采纳意愿，旨在为健康中国建设的深入推进，以及数字医疗在基层医疗中的广泛应用提供有力的决策支持。</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">竞赛与荣誉</h2>
+            
+            <div class="awards-container">
+                <div class="award-category">
+                    <h3>国家（国际）级奖项7项</h3>
+                    <div class="award-item">第九届全国大学生统计建模大赛本科组三等奖（队长）</div>
+                    <div class="award-item">2024年第十四届全国大学生市场调查与分析大赛一等奖（队长）</div>
+                    <div class="award-item">2024年第二届公共卫生安全与健康案例大赛二等奖（队长）</div>
+                    <div class="award-item">2023美国大学生数学建模竞赛国际二等奖（队长）</div>
+                    <div class="award-item">2022、2023"商谈赢家杯"全国大学生商务谈判大赛二、三等奖</div>
+                    <div class="award-item">2023中国综合社会调查数据分析与可视化大赛优秀奖（队长）</div>
+                </div>
+                
+                <div class="award-category">
+                    <h3>省市级奖项5项</h3>
+                    <div class="award-item">第十三届正大杯全国大学生市场调查与分析大赛北京赛区一等奖（队长）</div>
+                    <div class="award-item">第八届中国国际"互联网+"大学生创新创业大赛北京赛区三等奖（第二负责人）</div>
+                    <div class="award-item">2023年"挑战杯"首都大学生课外学术科技作品比赛三等奖（队长）</div>
+                    <div class="award-item">第十八届北京市大学生数智化企业经营沙盘大赛本科三等奖</div>
+                    <div class="award-item">第十九届北京市大学生数智化企业经营沙盘大赛本科三等奖</div>
+                    <div class="award-item" style="margin-top: 15px;"><strong>校级院级奖项10余项</strong></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            更新时间：2025年12月 | 简历HTML版本
+        </div>
+    </div>
+</body>
+</html>
